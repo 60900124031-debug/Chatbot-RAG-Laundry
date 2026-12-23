@@ -34,8 +34,8 @@ Proyek akhir mata kuliah Kecerdasan Buatan.
 ## Cara Menjalankan
 1. Clone repositori
    ```
-   git clone https://github.com/USERNAME/NAMA-REPO.git
-   cd NAMA-REPO
+   git clone https://github.com/60900124031-debug/Chatbot-RAG-Laundry
+   cd Chatbot-RAG-Laundry
    ```
 2. Pasang pustaka
    ```
